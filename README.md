@@ -128,4 +128,3 @@ Dependencies are downloaded from PyPI on the user's machine and are not stored i
 - Dependabot (`.github/dependabot.yml`) proposes monthly dependency updates.
 - `.gitignore` keeps `.venv`, build output, logs and data files (`*.csv`, `*.xlsx`, ...) out of the repository.
 - The repository contains no third-party libraries; they are installed from PyPI on each user's machine. See `THIRD_PARTY_NOTICES.md`.
-- `LICENSE` is a proprietary "all rights reserved" notice suitable for a private repo; replace it if you choose an open-source licence.
