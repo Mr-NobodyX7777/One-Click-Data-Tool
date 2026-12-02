@@ -2,11 +2,11 @@
 
 Native Python/PySide6 desktop tool: **Import → Understand → Clean → Visualize → Export**.
 Offline-first. Dark mode is on by default and can be changed from the View menu.
-<img width="1320" height="840" alt="image" src="https://github.com/user-attachments/assets/ee77d4f6-19c7-4257-b321-447398cb2995" />
-<img width="1320" height="840" alt="image" src="https://github.com/user-attachments/assets/9a2f0c89-172a-4e26-92e1-8ce61b9788b0" />
-<img width="1320" height="840" alt="image" src="https://github.com/user-attachments/assets/5d2fd79a-ef01-4aac-9a29-828162acb248" />
-<img width="1320" height="840" alt="image" src="https://github.com/user-attachments/assets/f42a1651-e7da-45a0-ac25-bcf461de0645" />
-<img width="1320" height="840" alt="image" src="https://github.com/user-attachments/assets/2497d115-bc4d-4eac-8cbb-a431c3bc3a4b" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/ee77d4f6-19c7-4257-b321-447398cb2995">   
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/9a2f0c89-172a-4e26-92e1-8ce61b9788b0" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/5d2fd79a-ef01-4aac-9a29-828162acb248" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/f42a1651-e7da-45a0-ac25-bcf461de0645" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/2497d115-bc4d-4eac-8cbb-a431c3bc3a4b" />
 
 ## Run the project
 
